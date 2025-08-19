@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yolande's Catering | Healthy Meal Plans & Lunch Boxes in Despatch</title>
+    <meta name="description" content="Yolande's Catering offers 28-day diet packages, family meals, kiddies lunch boxes, and catering. Serving Despatch, Uitenhage, and Port Elizabeth. Call 082 356 7232.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Custom CSS */
+        .hero-image {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80');
+            background-size: cover;
+            background-position: center;
+            min-height: 80vh;
+        }
+        
+        .menu-item:hover .menu-overlay {
+            opacity: 1;
+        }
+        
+        .menu-overlay {
+            transition: opacity 0.3s ease;
+            opacity: 0;
+        }
+        
+        .testimonial-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Active nav link */
+        .nav-link.active {
+            color: #3b82f6;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="font-sans bg-white">
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white shadow-md z-50">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold text-green-700">Yolande's Catering</a>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-gray-800 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link active text-gray-800 hover:text-blue-500">Home</a>
+                    <a href="#about" class="nav-link text-gray-800 hover:text-blue-500">About</a>
+                    <a href="#services" class="nav-link text-gray-800 hover:text-blue-500">Services</a>
+                    <a href="#menu" class="nav-link text-gray-800 hover:text-blue-500">Weekly Menu</a>
+                    <a href="#lunchboxes" class="nav-link text-gray-800 hover:text-blue-500">Kiddies Lunch</a>
+                    <a href="#testimonials" class="nav-link text-gray-800 hover:text-blue-500">Testimonials</a>
+                    <a href="#contact" class="nav-link text-gray-800 hover:text-blue-500">Contact</a>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4">
+                <a href="#home" class="block py-2 text-gray-800 hover:text-blue-500 nav-link active">Home</a>
+                <a href="#about" class="block py-2 text-gray-800 hover:text-blue-500 nav-link">About</a>
+                <a href="#services" class="block py-2 text-gray-800 hover:text-blue-500 nav-link">Services</a>
+                <a href="#menu" class="block py-2 text-gray-800 hover:text-blue-500 nav-link">Weekly Menu</a>
+                <a href="#lunchboxes" class="block py-2 text-gray-800 hover:text-blue-500 nav-link">Kiddies Lunch</a>
+                <a href="#testimonials" class="block py-2 text-gray-800 hover:text-blue-500 nav-link">Testimonials</a>
+                <a href="#contact" class="block py-2 text-gray-800 hover:text-blue-500 nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-image flex items-center justify-center text-white pt-20">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Healthy, Delicious Meals Delivered to Your Door</h1>
+            <p class="text-xl md:text-2xl mb-8">Affordable meal plans, kiddies lunch boxes, and catering for all occasions.</p>
+            <p class="text-lg mb-8 max-w-2xl mx-auto">We believe healthy eating should be simple, tasty, and affordable. Our 28-day diet plans, family meals, and school lunch boxes are crafted to make your life easier.</p>
+            <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">Order Your Meal Plan Today</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">About Yolande's Catering</h2>
+                    <p class="text-gray-700 mb-6">Yolande's Catering is based in Despatch and specializes in fresh, healthy meal prep and catering. From portion-controlled diet meals to kiddies lunch boxes, we make healthy eating affordable and convenient.</p>
+                    <div class="bg-white p-6 rounded-lg shadow-md mb-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Delivery Options</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-car text-green-600 mr-2"></i> Despatch: R20</li>
+                            <li class="flex items-center"><i class="fas fa-car text-green-600 mr-2"></i> Uitenhage: R30</li>
+                            <li class="flex items-center"><i class="fas fa-car text-green-600 mr-2"></i> Port Elizabeth: R50</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full text-lg transition duration-300 inline-block">Get Started</a>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Chef preparing meals" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-16">Our Services</h2>
+            
+            <!-- 28-Day Diet Package -->
+            <div class="flex flex-col md:flex-row items-center mb-20">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80" alt="Healthy diet meals" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+                <div class="md:w-1/2 md:pl-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">28-Day Diet Package</h3>
+                    <ul class="mb-6 space-y-2 text-gray-700">
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Ladies: R900 per week</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Men: R1000 per week</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Includes 3 meals per day</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Freshly prepared daily</li>
+                        <li class="flex items-center"><i class="fas fa-check-circle text-green-500 mr-2"></i> Portion-controlled for your goals</li>
+                    </ul>
+                    <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-full text-lg transition duration-300 inline-block">Order Diet Plan</a>
+                </div>
+            </div>
+            
+            <!-- Weekly Meal Options -->
+            <div class="flex flex-col md:flex-row-reverse items-center mb-20">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Family meals catering" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+                <div class="md:w-1/2 md:pr-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Weekly Meal Options</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-gray-800">Meals for 1</h4>
+                            <p class="text-green-600 font-bold">R270 per week</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-gray-800">Meals for 2</h4>
+                            <p class="text-green-600 font-bold">R460 per week</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-gray-800">Meals for 3</h4>
+                            <p class="text-green-600 font-bold">R700 per week</p>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg">
+                            <h4 class="font-semibold text-gray-800">Meals for 5</h4>
+                            <p class="text-green-600 font-bold">R1050 per week</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 mb-4">Perfect for busy families who want healthy, homemade meals without the hassle of cooking every day.</p>
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full text-lg transition duration-300 inline-block">Order Family Meals</a>
+                </div>
+            </div>
+            
+            <!-- Event Catering -->
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://images.unsplash.com/photo-1555244162-803834f70033?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Event catering" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+                <div class="md:w-1/2 md:pl-10">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Catering for Events</h3>
+                    <p class="text-gray-700 mb-6">We provide delicious, fresh catering for all your special occasions:</p>
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                        <li class="flex items-center"><i class="fas fa-utensils text-green-500 mr-2"></i> Weddings</li>
+                        <li class="flex items-center"><i class="fas fa-birthday-cake text-green-500 mr-2"></i> Birthday Parties</li>
+                        <li class="flex items-center"><i class="fas fa-briefcase text-green-500 mr-2"></i> Corporate Events</li>
+                        <li class="flex items-center"><i class="fas fa-users text-green-500 mr-2"></i> Family Gatherings</li>
+                    </ul>
+                    <p class="text-gray-700 mb-4">Custom menus available to suit your event's theme and dietary requirements.</p>
+                    <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-full text-lg transition duration-300 inline-block">Get Catering Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Menu Section -->
+    <section id="menu" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Weekly Menu</h2>
+            <p class="text-center text-gray-700 max-w-2xl mx-auto mb-12">Our menu changes weekly to provide variety and seasonal freshness. Here's a sample of what we offer:</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Monday -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden menu-item relative">
+                    <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Alfredo pasta" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Monday</h3>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Alfredo pasta</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Corn salad</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Garlic loaf</li>
+                        </ul>
+                    </div>
+                    <div class="menu-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0">
+                        <span class="text-white font-bold text-lg">Order for Monday</span>
+                    </div>
+                </div>
+                
+                <!-- Tuesday -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden menu-item relative">
+                    <img src="https://images.unsplash.com/photo-1565299624943-b4b66cd5c8e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2081&q=80" alt="Chicken mince pizza" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Tuesday</h3>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Chicken mince pizza</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Chips</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Fresh salad</li>
+                        </ul>
+                    </div>
+                    <div class="menu-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0">
+                        <span class="text-white font-bold text-lg">Order for Tuesday</span>
+                    </div>
+                </div>
+                
+                <!-- Wednesday -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden menu-item relative">
+                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Chicken chow mein" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Wednesday</h3>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Chicken chow mein</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Sweet & sour chicken</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Egg fu yung</li>
+                        </ul>
+                    </div>
+                    <div class="menu-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0">
+                        <span class="text-white font-bold text-lg">Order for Wednesday</span>
+                    </div>
+                </div>
+                
+                <!-- Thursday -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden menu-item relative">
+                    <img src="https://images.unsplash.com/photo-1603105037880-880cd4edfb0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Beef stew" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Thursday</h3>
+                        <ul class="text-gray-700 space-y-2">
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Beef stew</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Rice</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Fried potato & sweet potato</li>
+                            <li class="flex items-start"><i class="fas fa-check text-green-500 mt-1 mr-2"></i> Stir fry vegetables</li>
+                        </ul>
+                    </div>
+                    <div class="menu-overlay absolute inset-0 bg-black bg-opacity-70 flex items-center justify-center opacity-0">
+                        <span class="text-white font-bold text-lg">Order for Thursday</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300 inline-block">Order This Week's Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kiddies Lunch Boxes Section -->
+    <section id="lunchboxes" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Kiddies Lunch Boxes</h2>
+                    <p class="text-gray-700 mb-6">Perfect for busy parents who want to ensure their children have nutritious, delicious meals at school.</p>
+                    <div class="bg-green-50 p-6 rounded-lg mb-6">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3">Only R45 per lunch box</h3>
+                        <p class="text-gray-700 mb-4">Each lunch box includes:</p>
+                        <ul class="space-y-2">
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i> Juice</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i> Healthy snacks</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i> Sandwich or roll</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i> Fresh fruit</li>
+                            <li class="flex items-center"><i class="fas fa-check text-green-600 mr-2"></i> Fun surprise item</li>
+                        </ul>
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-full text-lg transition duration-300 text-center">Order Lunch Boxes</a>
+                        <a href="tel:0823567232" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full text-lg transition duration-300 text-center"><i class="fas fa-phone mr-2"></i> Call Now</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1579126038374-6064e9370f1f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Kids lunch box" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">What Our Customers Say</h2>
+            <p class="text-center text-gray-700 max-w-2xl mx-auto mb-12">Don't just take our word for it - hear from our satisfied customers!</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-md testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"The diet plan made healthy eating so easy - and it tastes amazing! I lost 8kg in my first month without feeling hungry."</p>
+                    <div class="flex items-center">
+                        <div class="bg-green-100 p-2 rounded-full mr-4">
+                            <i class="fas fa-user text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Michelle R.</h4>
+                            <p class="text-gray-600 text-sm">Diet Plan Customer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-md testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"My kids love their lunch boxes - fresh and fun every day. It's such a relief knowing they're eating well at school."</p>
+                    <div class="flex items-center">
+                        <div class="bg-blue-100 p-2 rounded-full mr-4">
+                            <i class="fas fa-user text-blue-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Colleen T.</h4>
+                            <p class="text-gray-600 text-sm">Parent</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-md testimonial-card">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"Great catering for our family event. Affordable and delicious. Everyone complimented the food and asked for your contact details!"</p>
+                    <div class="flex items-center">
+                        <div class="bg-green-100 p-2 rounded-full mr-4">
+                            <i class="fas fa-user text-green-600"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800">Pieter S.</h4>
+                            <p class="text-gray-600 text-sm">Event Host</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Get In Touch</h2>
+            <p class="text-center text-gray-700 max-w-2xl mx-auto mb-12">Ready to order or have questions? Contact us today!</p>
+            
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-sm mb-8">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Contact Details</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-phone-alt text-green-600 mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Phone/WhatsApp</h4>
+                                    <a href="tel:0823567232" class="text-gray-700 hover:text-green-600">082 356 7232</a>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-green-600 mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Service Areas</h4>
+                                    <p class="text-gray-700">Despatch, Uitenhage, Port Elizabeth</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fab fa-facebook text-green-600 mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Facebook</h4>
+                                    <a href="https://web.facebook.com/profile.php?id=61575848409432" target="_blank" class="text-gray-700 hover:text-green-600">Yolande's Catering</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-bold text-gray-800 mb-4">Quick Actions</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <a href="tel:0823567232" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-phone mr-2"></i> Call Now
+                            </a>
+                            <a href="https://wa.me/27823567232" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300 flex items-center justify-center">
+                                <i class="fab fa-whatsapp mr-2"></i> WhatsApp
+                            </a>
+                            <a href="#services" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300 flex items-center justify-center">
+                                <i class="fas fa-utensils mr-2"></i> View Services
+                            </a>
+                            <a href="https://web.facebook.com/profile.php?id=61575848409432" target="_blank" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-4 rounded-lg text-center transition duration-300 flex items-center justify-center">
+                                <i class="fab fa-facebook-f mr-2"></i> Facebook
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST" class="bg-gray-50 p-8 rounded-lg shadow-sm">
+                        <input type="hidden" name="_subject" value="New Contact Form Submission">
+                        <input type="hidden" name="_template" value="box">
+                        
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="phone" class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="service" class="block text-gray-700 font-medium mb-2">Service Interested In</label>
+                            <select id="service" name="service" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+                                <option value="">Select a service</option>
+                                <option value="28-Day Diet Plan">28-Day Diet Plan</option>
+                                <option value="Weekly Family Meals">Weekly Family Meals</option>
+                                <option value="Kiddies Lunch Boxes">Kiddies Lunch Boxes</option>
+                                <option value="Event Catering">Event Catering</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-8 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-4">Yolande's Catering</h3>
+                    <p class="max-w-xs">Healthy, delicious meals delivered to your door in Despatch, Uitenhage and Port Elizabeth.</p>
+                </div>
+                
+                <div class="mb-8 md:mb-0">
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-green-400 transition duration-300">Home</a></li>
+                        <li><a href="#about" class="hover:text-green-400 transition duration-300">About</a></li>
+                        <li><a href="#services" class="hover:text-green-400 transition duration-300">Services</a></li>
+                        <li><a href="#menu" class="hover:text-green-400 transition duration-300">Weekly Menu</a></li>
+                        <li><a href="#lunchboxes" class="hover:text-green-400 transition duration-300">Kiddies Lunch</a></li>
+                    </ul>
+                </div>
+                
+                <div class="mb-8 md:mb-0">
+                    <h4 class="text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><i class="fas fa-phone-alt mr-2"></i> <a href="tel:0823567232" class="hover:text-green-400 transition duration-300">082 356 7232</a></li>
+                        <li class="flex items-center"><i class="fab fa-whatsapp mr-2"></i> <a href="https://wa.me/27823567232" class="hover:text-green-400 transition duration-300">WhatsApp</a></li>
+                        <li class="flex items-center"><i class="fab fa-facebook mr-2"></i> <a href="https://web.facebook.com/profile.php?id=61575848409432" target="_blank" class="hover:text-green-400 transition duration-300">Facebook</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Business Hours</h4>
+                    <ul class="space-y-2">
+                        <li>Monday - Friday: 8am - 5pm</li>
+                        <li>Saturday: 9am - 1pm</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p>&copy; 2023 Yolande's Catering. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-green-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+        
+        // Active nav link highlighting
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+        
+        window.addEventListener('scroll', function() {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (pageYOffset >= (sectionTop - 300)) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+        
+        // Close mobile menu when clicking a link
+        const mobileLinks = document.querySelectorAll('#mobile-menu a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
